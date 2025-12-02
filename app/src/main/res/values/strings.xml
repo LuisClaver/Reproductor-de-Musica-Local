@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ProyectoT3V2</string>
+    <string name="previous_button">Previous Song</string>
+    <string name="play_pause_button">Play/Pause</string>
+    <string name="next_button">Next Song</string>
+    <string name="album_art_description">Album Art</string>
+    <string name="song_title_placeholder">Song Title</string>
+    <string name="song_artist_placeholder">Artist Name</string>
+    <string name="search_title">Search</string>
+</resources>
